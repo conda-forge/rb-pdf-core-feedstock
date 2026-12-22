@@ -57,3 +57,4 @@ extra:
   recipe-maintainers:
     - jdmarques
     - rudispr
+    - conda-forge/ruby
